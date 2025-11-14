@@ -1,0 +1,111 @@
+.statistics-container {
+    display: flex;  
+    align-items: flex-start; 
+}
+
+
+.statistics-content {      
+    height: 400px; 
+}
+
+.statistics-content h2 {
+    margin-left: 70px;
+    margin-top: 20px;
+    font-family: "Madimi One", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    color: #6fd0ee;
+}
+
+.statistics-vet-details{
+    margin-left: 70px;
+    background-color: #f9f9f9; 
+    border: 1px solid #ddd; 
+    margin-top: 20px; 
+    padding: 10px;
+    height: 230px; 
+    overflow-y: auto; 
+    opacity: 0.8;
+}
+
+.statistics-vet-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.statistics-vet-info {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+    width: 70%;
+    font-family: "Madimi One", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 14px;
+}
+
+.staistics-choice-buttons{   
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 20px;
+}
+
+.statistics-btn{
+    margin-top: 20px;
+    color: white;  
+    background-color: #6fd0ee;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;  
+}
+
+.statistics-btn:hover {
+    background-color: #e7feff ;  
+    transform: translateY(-2px);  
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);  
+    color: #6fd0ee;
+}
+
+.custom-tooltip{
+    background-color: white;
+    border: solid 1px gray;
+    color: white;
+}
+
+.intro{
+    color: black;
+}
+
+.desc{
+    color: #8884d8;
+}
+
+.btn-back{
+    margin-top: 20px;
+    color: white;  
+    background-color: #6fd0ee;
+    padding: 10px 20px;
+    border: none;
+    border-radius: none;
+    margin-bottom: 8px;
+    margin-left: 600px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;  
+  }
+  
+  .btn-back:hover{
+    background-color: #e7feff ;  
+    transform: translateY(-2px);  
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);  
+    color: #6fd0ee;
+  }

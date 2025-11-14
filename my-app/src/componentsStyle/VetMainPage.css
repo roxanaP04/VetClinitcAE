@@ -1,0 +1,110 @@
+.vetMainPage-container {
+    display: flex;
+    height: 100vh; 
+    
+  }
+  
+  .vetMenu {
+    flex: 0 0 100px; 
+
+  }
+  
+  .vetContent-content {
+    background: url('../images/dogvetmain.png') center center / cover no-repeat;
+    height: 100vh;
+    flex-grow: 1;
+    padding: 20px;
+    
+  }
+
+  .vetContent-text{
+    font-family: "Madimi One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #6fd0ee;
+  }
+  
+  .vetContent-appointments {
+    background-color: #f9f9f9; 
+    border: 1px solid #ddd; 
+    margin-top: 20px; 
+    padding: 10px;
+    height: 350px; 
+    overflow-y: auto; 
+    opacity: 0.8;
+  }
+  
+  .appointment-item {
+    background-color: #6fd0ee;
+    border: 1px solid #6fd0ee; 
+    margin-bottom: 10px; 
+    padding: 10px; 
+    border-radius: 5px; 
+  }
+  
+
+  .vetContent-appointments::-webkit-scrollbar {
+    width: 6px; 
+  }
+  
+  .vetContent-appointments::-webkit-scrollbar-thumb {
+    background-color: #888; 
+    border-radius: 3px; 
+  }
+  
+  .vetContent-appointments::-webkit-scrollbar-thumb:hover {
+    background-color: #555; 
+  }
+  
+  .appointments-list p{
+    font-family: "Madimi One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: black;
+  }
+
+  .appointment-component {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .appointment-info {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+    width: 70%;
+  }
+  
+  .appointment-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .appointment-btn-vet {
+    padding: 10px 40px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    outline: none;
+    background-color: #6fd0ee;
+    color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, box-shadow 0.3s;
+    opacity: 1;
+  }
+  
+  .appointment-btn:hover {
+    background-color: #5fc0dd;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+
+  

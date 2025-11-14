@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Madimi One", sans-serif;
+}
+
+.medical-records-container {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+    font-style: normal;
+    padding: 20px;
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('../images/recordPhoto.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-sizing: border-box;
+}
+
+.medical-records-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.medical-records-header h2 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.btn-back {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #6fd0ee;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-back:hover {
+    background-color: white;
+    color: #6fd0ee;
+    border: 1px solid #6fd0ee;
+}
+
+.medical-records {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.record {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: rgba(249, 249, 249, 0.9);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.record h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.record p {
+    color: #555;
+    margin: 5px 0;
+}

@@ -1,0 +1,64 @@
+.pageTitle{
+    display: inline;
+    justify-content: center;
+    font-family: "Madimi One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: azure;
+}
+
+
+.signup-container {
+    display: grid;
+    justify-items: center;
+    grid-template-columns: 1fr;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #89cff0;
+  }
+  
+  
+  .signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 300px;
+    font-family: "Madimi One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: azure;
+    justify-content: center;
+  }
+  
+  .signup-input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    opacity: 0.7;
+  }
+  
+  .signup-btn, .cancel-btn-signup {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #6fd0ee; 
+    cursor: pointer;
+    opacity: 1;
+  }
+
+  .cancel-btn-signup:hover{
+    background-color: #e7feff ;  
+    transform: translateY(-2px);  
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);  
+    color: #6fd0ee;
+  }
+
+  
+
+  

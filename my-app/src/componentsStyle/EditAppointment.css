@@ -1,0 +1,96 @@
+.edit-appointment-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Madimi One", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    width: 900px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    background: white;
+    background-size: cover;
+    background-position: center;
+}
+
+.edit-appointment-title h2, .edit-appointment-title h3 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: #6fd0ee;
+}
+
+.edit-appointment-form {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.left-column, .right-column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin: 10px;
+}
+
+.available-times {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px 0;  
+}
+
+.edit-appointment-form h3 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: #6fd0ee;
+}
+
+.available-times button.time-btn {
+    padding: 5px 20px; 
+    margin: 5px;  
+    border: 2px solid #ccc; 
+    background-color: #f9f9f9; 
+    cursor: pointer;
+    border-radius: 20px; 
+    transition: background-color 0.2s ease;
+    font-size: 1em;
+    font-weight: bold; 
+    color: #333; 
+    width: auto; 
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.available-times button.time-btn:hover {
+    background-color: #e2e2e2; 
+    border-color: #6fd0ee; 
+}
+
+.available-times button.time-btn.selected {
+    background-color: #6fd0ee;
+    color: white; 
+    border-color: #6fd0ee; 
+}
+
+
+.edit-appointment-btn {
+    display: flex;
+    justify-content: space-around;
+    width: 100%; 
+    margin-top: 20px;
+}
+
+.cancel-btn, .save-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    background-color: #6fd0ee;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.cancel-btn:hover, .save-btn:hover {
+    background-color: #5bc0de;
+    transform: scale(1.05);
+}

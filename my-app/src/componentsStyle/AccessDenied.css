@@ -1,0 +1,30 @@
+.access-denied {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #6fd0ee;
+    text-align: center;
+    background-image: url('../images/signupImg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
+}
+
+
+.access-denied h1, 
+.access-denied h3{
+    margin: 10px 0;
+    color: white;
+}
+
+.access-denied button{
+    color: #6fd0ee;
+}
+
+.access-denied button:hover{
+    color: white;
+    background-color: #6fd0ee;
+}
+

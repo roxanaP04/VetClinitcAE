@@ -1,0 +1,51 @@
+.edit-pet-container {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 94.5vh; 
+    margin-top: -10px; 
+    padding: 20px;
+    font-family: "Madimi One", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    color: white;
+    background-image: url('../images/petProfBack.png');
+    background-size: cover; 
+    background-position: center; 
+}
+
+.edit-card {
+    width: 50%; 
+    max-width: 600px; 
+    min-width: 300px;
+    border-radius: 20px;
+    padding: 40px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(111, 208, 238, 0.5);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.edit-buttons {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px; 
+}
+
+.btn {
+    background: #6fd0ee;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: opacity 0.3s ease;
+    border-radius: 5px;
+}
+
+.btn:hover {        
+    opacity: 0.8;
+}

@@ -1,0 +1,84 @@
+.vet-layout {
+  display: flex;
+  padding: 0;
+  background-color: rgba(111, 208, 238, 0.5);
+  min-height: 100vh;
+}
+
+.vetmenu {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 290px; 
+  height: 100vh;
+  background-color: #fff;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+  padding: 0;
+  margin: 0;
+}
+
+.vet-clients-container {
+  flex-grow: 1;
+  margin-left: 290px; 
+  background-color: #ffffff;
+  padding: 20px; 
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.vet-clients-header {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px; 
+  font-family: "Madimi One", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  color: #6fd0ee;
+}
+
+.vet-clients-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #e2e2e2; 
+  border-radius: 8px;
+  background-color: #fafafa; 
+}
+
+.vet-clients-info {
+  flex-grow: 1;
+}
+
+.vet-clients-info p {
+  margin: 5px 0; 
+  color: #666; 
+  font-family: "Madimi One", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.vet-clients-btn {
+  margin-left: 20px; 
+}
+
+.vet-clients-btn-b {
+  background-color: #6fd0ee;  
+    color: white;  
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;  
+}
+
+.vet-clients-btn-b:hover {
+  background-color: #e7feff ;  
+  transform: translateY(-2px);  
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);  
+  color: #6fd0ee;
+}
+

@@ -1,0 +1,114 @@
+.vet-medical-reports-container {
+    display: flex;
+    margin-left: 300px;
+    font-family: "Madimi One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.vetmenu {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 290px; 
+    height: 100vh;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.vet-medical-reports-card {
+    flex: 3;
+    padding: 20px;
+    width: 100%;
+}
+
+.vet-medical-switch-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #6fd0ee;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.vet-medical-switch-btn:hover {
+    background-color: white;
+    color: #6fd0ee;
+}
+
+.vet-medical-reports-appointment, .vet-medical-reports-report {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.vet-medical-reports-appointment h3, .vet-medical-reports-report h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.vet-medical-reports-appointment h4, .vet-medical-reports-report p {
+    color: #555;
+    margin: 5px 0;
+}
+
+.vet-medical-reports-textarea {
+    width: 85%;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 10px;
+    resize: none;
+}
+
+.vet-medical-reports-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #6fd0ee;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.vet-medical-reports-btn:hover {
+    background-color: #6fd0ee;
+}
+
+.vet-medical-reports-report {
+    position: relative;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.vet-medical-reports-report h3 {
+    font-size: 1.2em;
+    color: #2c3e50;
+}
+
+.vet-medical-reports-report p {
+    font-size: 1em;
+    color: #34495e;
+    margin: 8px 0;
+}
+
+.vet-medical-reports-report .report-id {
+    background-color: #458092;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
